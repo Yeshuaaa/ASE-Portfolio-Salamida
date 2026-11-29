@@ -1,4 +1,4 @@
-# ASE Portfolio – Sophia Salamida
+# ASE Portfolio – Yeshua Adrian Salamida
 
 Welcome to my **Agentic Software Engineering (ASE) Portfolio** for **CPELX330** at National University – College of Engineering (Term 2, 2026–2027).
 
