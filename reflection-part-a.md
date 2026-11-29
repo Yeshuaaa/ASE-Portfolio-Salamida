@@ -24,12 +24,4 @@ AI agents can make mistakes quickly and at a large scale, and they do not truly 
 
 ## What I Learned
 
-Before this activity, I thought of AI mostly as a model that gives predictions. Now I understand that an AI *agent* goes further: it can plan, use tools, and take actions on its own. That makes it more useful, but also riskier. I realized that good software engineering habits, such as working in short Sprints, using Git for every change, and testing often, matter even more when the software can make its own decisions. The NIST AI Risk Management Framework also showed me that safety, privacy, and human oversight should be planned from the start, not added at the end.
-
-## References
-
-- Chacon, S., & Straub, B. (2014). *Pro Git* (2nd ed.). Apress. https://git-scm.com/book/en/v2
-- National Institute of Standards and Technology. (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)* (NIST AI 100-1). https://doi.org/10.6028/NIST.AI.100-1
-- Russell, S., & Norvig, P. (2021). *Artificial intelligence: A modern approach* (4th ed.). Pearson.
-- Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide*. https://scrumguides.org
-- Sommerville, I. (2016). *Software engineering* (10th ed.). Pearson.
+Before this activity, I thought of AI mostly as a model that gives predictions. Now I understand that an AI *agent* goes further: it can plan, use tools, and take actions on its own. That makes it more useful, but also riskier. I realized that good software engineering habits, such as working in short Sprints, using Git for every change, and testing often, matter even more when the software can make its own decisions. The NIST AI Risk Management Framework also showed me that safety, privacy, and human oversight should be planned from the start, not added at the 
